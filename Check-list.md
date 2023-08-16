@@ -30,9 +30,7 @@ _**It is important to link the test steps with pull request**_
 ### Description
 - [ ] Briefly describe the changes in the changelog included in the pull request
 - [ ] Updated demo for pull request
-***
-
-- [ ] Check the description OVERVIE
+- [ ] Check the description OVERVIEV
 - [ ] Link pull request into issues 
 - [ ] Using closes tag to close issues when merged pull request
 
