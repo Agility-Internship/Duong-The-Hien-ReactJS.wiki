@@ -24,7 +24,7 @@
 - [ ] Compare style with design (if any)
 - [ ] Check responsive on different screens **( allways )**
 
-## 3.Pull request
+## 4.Pull request
 _**It is important to link the test steps with pull request**_
 
 ### Description
@@ -36,7 +36,7 @@ _**It is important to link the test steps with pull request**_
 - [ ] Link pull request into issues 
 - [ ] Using closes tag to close issues when merged pull request
 
-## 4.Note
+## 5.Note
 > Hover should be the same color but lighter or darker
 
 
