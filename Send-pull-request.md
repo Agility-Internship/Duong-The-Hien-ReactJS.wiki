@@ -1,0 +1,2 @@
+* [Task#23](https://github.com/Agility-Internship/Duong-The-Hien-ReactJS/issues/91): DevTask: Create Cart Summary Button and Sidebar #91
+* [Pull request#92](https://github.com/Agility-Internship/Duong-The-Hien-ReactJS/pull/92) : Task#23 - Feat: Shopping cart component #92
