@@ -1,11 +1,38 @@
-# Title of the page
+# Step
 
-## Checklist
+## 1. Before coding
+- [ ] Remember to divide the tasks according to the rules (UI first, handle later) and each task needs to test the responses carefully before submitting the reposive._(Hãy nhớ phân thực hiện các task theo quy tắc ( UI trước, handle sau ) và mỗi task cần phải test kỹ các reponsive trước khi gửi pull request)._
+- [ ] Create a branch name that matches the task ( ex: feature/filter-prices-product-card )
 
-- [ ] Mục 1
-- [x] Mục 2 (đã hoàn thành)
-- [ ] Mục 3
-- [ ] ...
+## 2.Code
 
-## Phần tiếp theo
+### Check and add comments
+ * * [ ] When import components
+ * * [ ] When declaring a component
+ * * [ ] When creating a new prop for components
+> Always have a space before a comment 
+
+### Props
+ * * [ ] Check props default value
+ * * [ ] Check props propsTypes
+> Usually the default value for arrays is [ ]
+***
+- [ ] Formating code `npx prettier --write "src"`
+
+## 3.Testing
+
+- [ ] Compare style with design (if any)
+- [ ] Check responsive on different screens **( allways )**
+
+## 3.Pull request
+_**It is important to link the test steps with pull request**_
+- [ ] Check the description from the created task
+- [ ] Link pull request into issues 
+- [ ] Using closes tag to close issues when merged pull request
+
+## 4.Note
+> Hover should be the same color but lighter or darker
+
+
+
 
