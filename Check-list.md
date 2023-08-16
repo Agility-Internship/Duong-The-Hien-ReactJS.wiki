@@ -26,7 +26,13 @@
 
 ## 3.Pull request
 _**It is important to link the test steps with pull request**_
-- [ ] Check the description from the created task
+
+### Description
+- [ ] Briefly describe the changes in the changelog included in the pull request
+- [ ] Updated demo for pull request
+***
+
+- [ ] Check the description OVERVIE
 - [ ] Link pull request into issues 
 - [ ] Using closes tag to close issues when merged pull request
 
