@@ -34,7 +34,9 @@ _**It is important to link the test steps with pull request**_
 - [ ] Link pull request into issues 
 - [ ] Using closes tag to close issues when merged pull request
 
-## 5.Note
+## 5.Spell check
+
+## 6.Note
 > Hover should be the same color but lighter or darker
 
 
