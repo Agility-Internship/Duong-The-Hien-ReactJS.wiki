@@ -1,6 +1,9 @@
 - Luôn mind set là split component
 - Lưu ý comon components ( có thể mở rộng được )
 - Button type submit 
+## Button
+### Button and link
+- Nếu có sử dụng để chuyển sang một trang khác thì ta có thể tận dụng được thẻ a, còn không sử dụng để reload trang thì hãy sử dụng button
 ### Button type
 Trong HTML, thẻ <button> có một số giá trị cho thuộc tính "type" để xác định loại button. Dưới đây là các giá trị phổ biến của thuộc tính "type" cho thẻ <button>:
 
