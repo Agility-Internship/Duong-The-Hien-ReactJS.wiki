@@ -38,7 +38,7 @@ _**It is important to link the test steps with pull request**_
 
 ## 6.Note
 > Hover should be the same color but lighter or darker
-
+* When fix comment or any update, update demo to pull request
 
 
 
