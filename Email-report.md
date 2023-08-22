@@ -1,6 +1,5 @@
 I. FINISHED:
 - PR chưa dc MR thì chưa dc coi là Finish
-- 
 II. IN PROGRESS:
 - Những PR chưa được MR hay là những tác vụ chưa hoàn thành
 III. ISSUES:
